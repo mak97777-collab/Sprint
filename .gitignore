@@ -1,0 +1,16 @@
+# Local environment config
+.env
+.env.backup
+.env.production
+
+# Database backups
+*.sql
+*.sql.gz
+
+# Microsoft Excel temp / lock files
+~$*.xlsx
+*.xlsx.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
